@@ -1,127 +1,84 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-02T15:06:51.238Z",
+ "generatedAt": "2026-12-03T17:17:04.985Z",
  "weekly": {
-  "title": "Contact Missions Event",
-  "range": "November 12 – December 2, 2026",
-  "ends": "2026-12-03T09:00:00.000Z",
+  "title": "Operation Paper Trail and Money Laundering",
+  "range": "December 3 – 9, 2026",
+  "ends": "2026-12-10T09:00:00.000Z",
   "bonuses": [
    {
-    "mult": "4×",
-    "text": "GTA$ & RP on Freemode Challenges"
+    "mult": "3×",
+    "text": "GTA$ & RP on Operation Paper Trail"
    },
    {
     "mult": "3×",
-    "text": "GTA$ & RP on Stunt Races"
-   },
-   {
-    "mult": "3×",
-    "text": "GTA$ & RP on Community Series Jobs"
+    "text": "GTA$ & RP on Money Laundering"
    },
    {
     "mult": "2×",
-    "text": "GTA$ & RP on KnoWay Out"
-   },
-   {
-    "mult": "2×",
-    "text": "GTA$ & RP on Client Jobs"
-   },
-   {
-    "mult": "2×",
-    "text": "GTA$ & RP on New Listings"
-   },
-   {
-    "mult": "2×",
-    "text": "GTA$ & RP on Ron's Missions"
-   },
-   {
-    "mult": "2×",
-    "text": "GTA$ & RP on Lamar's Missions"
-   },
-   {
-    "mult": "2×",
-    "text": "GTA$ & RP on Gerald's Missions"
-   },
-   {
-    "mult": "2×",
-    "text": "GTA$ & RP on Lamar's Lowriders"
-   },
-   {
-    "mult": "2×",
-    "text": "GTA$ & RP on Lester's Missions"
-   },
-   {
-    "mult": "2×",
-    "text": "GTA$ & RP on Mobile Operations"
-   },
-   {
-    "mult": "2×",
-    "text": "GTA$ & RP on Project Overthrow"
-   },
-   {
-    "mult": "2×",
-    "text": "GTA$ & RP on Madrazo Dispatch Services"
-   },
-   {
-    "mult": "2×",
-    "text": "GTA$ & RP on Gerald's Last Play"
-   },
-   {
-    "mult": "2×",
-    "text": "GTA$ & RP on Simeon's Premium Deluxe Repo Work"
-   },
-   {
-    "mult": "2×",
-    "text": "GTA$ & RP on Sumo (Remix)"
+    "text": "GTA$ & RP on The Black Box File"
    },
    {
     "mult": "2×",
     "text": "GTA$ & RP on The Brute Force File"
+   },
+   {
+    "mult": "2×",
+    "text": "GTA$ & RP on The Fine Art File"
+   },
+   {
+    "mult": "2×",
+    "text": "GTA$ & RP on The Project Breakaway File"
+   },
+   {
+    "mult": "2×",
+    "text": "GTA$ & RP on Hunting Pack (Remix)"
+   },
+   {
+    "mult": "2×",
+    "text": "GTA$ & RP on Community Series Jobs"
    }
   ],
   "rewards": [
-   "Win two Stunt Races to get $100,000",
+   "Complete 5 FIB Files to get $100,000",
    "Gun Van: free Baseball Bat & Knife"
   ],
-  "podium": "Everon",
-  "prizeRide": "Powersurge",
+  "podium": "Itali GTO",
+  "prizeRide": "Clique Wagon",
   "sales": [
-   "30% off: Castigator, Hotring Sabre, Impaler LX, Tahoma Coupe, Vagner, Vivanite, Wastelander, I-Wagen, Tailgater S, Rebla GTS"
+   "40% off: Darnell Bros Garment Factory, Darnell Bros Garment Factory",
+   "30% off: V-STR, Turreted Limo, Surfer Custom, Raiden, Yosemite 1500, Stinger GT, Penetrator, Itali GTB, Cypher, Warrener HKR"
   ],
   "extras": [
    {
     "title": "Kortz Center Heist Primary Targets",
     "items": [
-     "In Excess of Success",
-     "What are Melons?",
-     "Breathless"
+     "Teckels",
+     "A Cast of Characters",
+     "Mi O Melee"
     ]
    },
    {
     "title": "Salvage Yard Robberies",
     "items": [
-     "The Gangbanger Robbery: Seminole Frontier",
-     "The McTony Robbery: Hotring Everon",
-     "The Cargo Ship Robbery: Stinger TT"
+     "The McTony Robbery: Hermes",
+     "The Podium Robbery: Stirling GT",
+     "The Gangbanger Robbery: Corsita"
     ]
    },
    {
     "title": "Premium Race & Trials",
     "items": [
-     "Premium Race: Down the Drain",
-     "Time Trial: Calafia Way",
-     "HSW Time Trial: Sandy Shores to La Puerta"
+     "Premium Race: Art to Art",
+     "Time Trial: Raton Canyon",
+     "HSW Time Trial: Terminal to Chiliad Mountain State Wilderness"
     ]
    }
   ],
   "methodEvents": {
-   "knoway": {
-    "x": 2,
-    "label": "2× this week (ends Dec 2)"
-   },
-   "terrorbyte": {
-    "x": 2,
-    "label": "2× this week (ends Dec 2)"
+   "carwash": {
+    "x": 3,
+    "label": "3× this week (ends Dec 9)"
    }
   },
   "methodBonuses": {},
@@ -3060,6 +3017,12 @@
  "patched": [],
  "history": [
   {
+   "at": "2026-12-03T17:17:04.985Z",
+   "changes": [
+    "This week: Operation Paper Trail and Money Laundering (December 3 – 9, 2026)"
+   ]
+  },
+  {
    "at": "2026-11-11T21:56:05.495Z",
    "changes": [
     "This week: Contact Missions Event (November 12 – December 2, 2026)"
@@ -3102,7 +3065,9 @@
    ]
   }
  ],
- "changes": [],
+ "changes": [
+  "This week: Operation Paper Trail and Money Laundering (December 3 – 9, 2026)"
+ ],
  "warnings": [
   "GTA Boss solo money guide: methods table not found (layout changed?) (kept previous data)",
   "r/GTAGlitches working list: only 0 glitches found (layout changed?) (kept previous data)"
@@ -3113,7 +3078,7 @@
    "name": "GTABase weekly update",
    "url": "https://www.gtabase.com/gta-online/weekly-update-bonuses-discounts",
    "ok": true,
-   "checkedAt": "2026-12-02T15:06:51.238Z"
+   "checkedAt": "2026-12-03T17:17:04.985Z"
   },
   {
    "id": "guide",
@@ -3121,7 +3086,7 @@
    "url": "https://www.gtaboss.gg/gta-5-online/guides/solo-money-making-guide-gta-online",
    "ok": false,
    "error": "methods table not found (layout changed?)",
-   "checkedAt": "2026-12-02T15:06:51.238Z"
+   "checkedAt": "2026-12-03T17:17:04.985Z"
   },
   {
    "id": "hub",
@@ -3129,9 +3094,9 @@
    "url": "https://gtaglitches.com/working-glitches",
    "ok": false,
    "error": "only 0 glitches found (layout changed?)",
-   "checkedAt": "2026-12-02T15:06:51.238Z"
+   "checkedAt": "2026-12-03T17:17:04.985Z"
   }
  ],
  "ok": true,
- "contentHash": "6635a42c02ed"
+ "contentHash": "3d58c7c40bd3"
 }
