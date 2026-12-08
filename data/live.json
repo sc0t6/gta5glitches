@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-07T13:19:21.831Z",
+ "generatedAt": "2026-12-08T04:21:54.924Z",
  "weekly": {
   "title": "Operation Paper Trail and Money Laundering",
   "range": "December 3 – 9, 2026",
@@ -3076,7 +3076,7 @@
    "name": "GTABase weekly update",
    "url": "https://www.gtabase.com/gta-online/weekly-update-bonuses-discounts",
    "ok": true,
-   "checkedAt": "2026-12-07T13:19:21.831Z"
+   "checkedAt": "2026-12-08T04:21:54.924Z"
   },
   {
    "id": "guide",
@@ -3084,7 +3084,7 @@
    "url": "https://www.gtaboss.gg/gta-5-online/guides/solo-money-making-guide-gta-online",
    "ok": false,
    "error": "methods table not found (layout changed?)",
-   "checkedAt": "2026-12-07T13:19:21.831Z"
+   "checkedAt": "2026-12-08T04:21:54.924Z"
   },
   {
    "id": "hub",
@@ -3092,7 +3092,7 @@
    "url": "https://gtaglitches.com/working-glitches",
    "ok": false,
    "error": "only 0 glitches found (layout changed?)",
-   "checkedAt": "2026-12-07T13:19:21.831Z"
+   "checkedAt": "2026-12-08T04:21:54.924Z"
   }
  ],
  "ok": true,
