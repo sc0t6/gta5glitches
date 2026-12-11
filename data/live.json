@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-10T09:32:51.004Z",
+ "generatedAt": "2026-12-11T02:44:56.362Z",
  "weekly": {
   "title": "Aviation Week",
   "range": "December 10 – 16, 2026",
@@ -3061,9 +3061,7 @@
    ]
   }
  ],
- "changes": [
-  "This week: Aviation Week (December 10 – 16, 2026)"
- ],
+ "changes": [],
  "warnings": [
   "GTA Boss solo money guide: methods table not found (layout changed?) (kept previous data)",
   "r/GTAGlitches working list: only 0 glitches found (layout changed?) (kept previous data)"
@@ -3074,7 +3072,7 @@
    "name": "GTABase weekly update",
    "url": "https://www.gtabase.com/gta-online/weekly-update-bonuses-discounts",
    "ok": true,
-   "checkedAt": "2026-12-10T09:32:51.004Z"
+   "checkedAt": "2026-12-11T02:44:56.362Z"
   },
   {
    "id": "guide",
@@ -3082,7 +3080,7 @@
    "url": "https://www.gtaboss.gg/gta-5-online/guides/solo-money-making-guide-gta-online",
    "ok": false,
    "error": "methods table not found (layout changed?)",
-   "checkedAt": "2026-12-10T09:32:51.004Z"
+   "checkedAt": "2026-12-11T02:44:56.362Z"
   },
   {
    "id": "hub",
@@ -3090,7 +3088,7 @@
    "url": "https://gtaglitches.com/working-glitches",
    "ok": false,
    "error": "only 0 glitches found (layout changed?)",
-   "checkedAt": "2026-12-10T09:32:51.004Z"
+   "checkedAt": "2026-12-11T02:44:56.362Z"
   }
  ],
  "ok": true,
