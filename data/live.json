@@ -1,72 +1,70 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-16T17:12:22.855Z",
+ "generatedAt": "2026-12-17T00:03:13.407Z",
  "weekly": {
-  "title": "Aviation Week",
-  "range": "December 10 – 16, 2026",
-  "ends": "2026-12-17T09:00:00.000Z",
+  "title": "Christmas Event",
+  "range": "December 17 – January 6, 2027",
+  "ends": "2027-01-07T09:00:00.000Z",
   "bonuses": [
    {
-    "mult": "4×",
-    "text": "GTA$ & RP on Junk Energy Skydives"
+    "mult": "5×",
+    "text": "GTA$ & RP on Pizza This..."
    },
    {
     "mult": "3×",
-    "text": "GTA$ & RP on Project Overthrow"
+    "text": "GTA$ & RP on Entourage"
    },
    {
-    "mult": "2×",
-    "text": "GTA$ & RP on Air Freight Cargo"
+    "mult": "3×",
+    "text": "GTA$ & RP on Beast vs. Slasher"
    },
    {
-    "mult": "2×",
-    "text": "GTA$ & RP on LSA Operations"
-   },
-   {
-    "mult": "2×",
-    "text": "GTA$ & RP on Flight School"
-   },
-   {
-    "mult": "2×",
-    "text": "GTA$ & RP on Stockpile"
-   },
-   {
-    "mult": "2×",
+    "mult": "3×",
     "text": "GTA$ & RP on Community Series Jobs"
    }
   ],
   "rewards": [
-   "Complete 1 Project Overthrow Mission to get $100,000"
+   "December 17-22: Win five Adversary Modes to get $200,000",
+   "December 23-29: Win five Snowball Deathmatches to get $200,000",
+   "December 30 - January 6: Complete 10 Pizza Deliveries to get $200,000",
+   "Gun Van: free Candy Cane, Snowball Launcher & Firework Launcher"
   ],
-  "podium": "Tigon",
-  "prizeRide": "Z-Type",
+  "podium": "Shinobi",
+  "prizeRide": "SC1",
   "sales": [
-   "40% off: Avenger",
-   "30% off: Gauntlet Hellfire, Brawler, RT3000, FR36, Casco, Cinquemila, GB200, Journey II"
+   "30% off: Dune FAV, Broadway, Drift Yosemite, Tulip M-100, Turismo Classic, Nightshark, Coquette D1, Vagrant, Ardent, Tempesta, Neon, Deviant + 3 more"
   ],
   "extras": [
    {
+    "title": "Other Bonuses",
+    "items": [
+     "3X $& RP: Snowball Deathmatches",
+     "2X $& RP: Cocaine Sell Missions",
+     "2X $: Street Dealers"
+    ]
+   },
+   {
     "title": "Kortz Center Heist Primary Targets",
     "items": [
-     "Trust",
-     "Brother Brother",
-     "The Girl With the Pearl Necklace"
+     "Dec 17-22: \"Until Death\", \"Gone To Seed\" & \"Chat on Fruit\"",
+     "Dec 23-29: \"Hare Oneself Think\", \"True Love\" & \"Pumpkin\"",
+     "Dec 30-Jan 6: \"What are Melons?\", \"Breathless\" & \"Twindifference\""
     ]
    },
    {
     "title": "Salvage Yard Robberies",
     "items": [
-     "The Gangbanger Robbery: Brigham",
-     "The Cargo Ship Robbery: Gauntlet Hellfire",
-     "The Duggan Robbery: Neo"
+     "Dec 17-22: The Cargo Ship Robbery: Autarch (claimable, LS Pounders plate) | The McTony Robbery: Stirling GT | The Podium Robbery: Torero",
+     "Dec 23-29: The Podium Robbery: Clique (claimable, Liberty City plate) | The Duggan Robbery: Hotring Everon | The Gangbanger Robbery: Cheetah Classic",
+     "Dec 30-Jan 6: The Gangbanger Robbery: Comet Safari (claimable) | The Cargo Ship Robbery: ZR350 | The McTony Robbery: Zorrusso"
     ]
    },
    {
     "title": "Premium Race & Trials",
     "items": [
-     "Premium Race: Cutting Coroners",
-     "Time Trial: Down Chiliad",
-     "HSW Time Trial: Pacific Bluffs to Mount Gordo"
+     "Premium Races - Dec 17-22: Crossing Paths - Dec 23-29: Business Trip - Dec 30-Jan 6: A Sign of Things to Come",
+     "Time Trials - Dec 17-22: Elysian Island - Dec 23-29: Galileo Park - Dec 30-Jan 6: Stab City",
+     "HSW Time Trials - Dec 17-22: North Chumash to Palomino Highlands - Dec 23-29: East Vinewood to Vespucci Beach - Dec 30-Jan 6: Del Perro Beach to Murietta Heights"
     ]
    }
   ],
@@ -3007,6 +3005,12 @@
  "patched": [],
  "history": [
   {
+   "at": "2026-12-17T00:03:13.407Z",
+   "changes": [
+    "This week: Christmas Event (December 17 – January 6, 2027)"
+   ]
+  },
+  {
    "at": "2026-12-10T09:32:51.004Z",
    "changes": [
     "This week: Aviation Week (December 10 – 16, 2026)"
@@ -3061,7 +3065,9 @@
    ]
   }
  ],
- "changes": [],
+ "changes": [
+  "This week: Christmas Event (December 17 – January 6, 2027)"
+ ],
  "warnings": [
   "GTA Boss solo money guide: methods table not found (layout changed?) (kept previous data)",
   "r/GTAGlitches working list: only 0 glitches found (layout changed?) (kept previous data)"
@@ -3072,7 +3078,7 @@
    "name": "GTABase weekly update",
    "url": "https://www.gtabase.com/gta-online/weekly-update-bonuses-discounts",
    "ok": true,
-   "checkedAt": "2026-12-16T17:12:22.855Z"
+   "checkedAt": "2026-12-17T00:03:13.407Z"
   },
   {
    "id": "guide",
@@ -3080,7 +3086,7 @@
    "url": "https://www.gtaboss.gg/gta-5-online/guides/solo-money-making-guide-gta-online",
    "ok": false,
    "error": "methods table not found (layout changed?)",
-   "checkedAt": "2026-12-16T17:12:22.855Z"
+   "checkedAt": "2026-12-17T00:03:13.407Z"
   },
   {
    "id": "hub",
@@ -3088,9 +3094,9 @@
    "url": "https://gtaglitches.com/working-glitches",
    "ok": false,
    "error": "only 0 glitches found (layout changed?)",
-   "checkedAt": "2026-12-16T17:12:22.855Z"
+   "checkedAt": "2026-12-17T00:03:13.407Z"
   }
  ],
  "ok": true,
- "contentHash": "d980a9b62666"
+ "contentHash": "e19e662a86a9"
 }
